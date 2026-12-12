@@ -1,0 +1,1 @@
+{"sqlManagerClass":"org.eu.hanana.reimu.webui.core.database.Mysql","constructorSignature":"<init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V","constructorArgs":["jdbc:mysql://192.168.1.103/hanana_webui","root1","a"]}

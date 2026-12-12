@@ -1,0 +1,121 @@
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\proj\hanana_glgw\build\classes\java\main to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\org.projectlombok\lombok\1.18.46\a5cfe99fdf320e84955ef653f2ce1bf789d11385\lombok-1.18.46.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.netty\netty-all\4.2.0.RC2\f1e1fc9146bf273752f33718b20e751b1a8d3c41\netty-all-4.2.0.RC2.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.netty.incubator\netty-incubator-codec-http3\0.0.28.Final\5ecb72562303572529716701d1cc11c4c5d93659\netty-incubator-codec-http3-0.0.28.Final.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.projectreactor.netty\reactor-netty\1.2.2\32ddd5563da97404c5db7d6c5b06aa82d512412d\reactor-netty-1.2.2.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\org.eu.hanana.reimu.webui\webui\1.0.12\5b7c025b3838cd99227bbca45147559b8e6071a\webui-1.0.12.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.netty\netty-handler-proxy\4.2.0.RC2\33c6d652b5a6f56fa5694bf2939d17c05b1ec5c2\netty-handler-proxy-4.2.0.RC2.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.netty\netty-codec-http2\4.2.0.RC2\1780cc0137102a3476e7aea70b483641e6b37e10\netty-codec-http2-4.2.0.RC2.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.netty\netty-codec-http\4.2.0.RC2\488886fd8cb2e6724cafcdd31582ed64a33bce1\netty-codec-http-4.2.0.RC2.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.netty\netty-resolver-dns-classes-macos\4.2.0.RC2\b22b6aa288cc7d0ebf911b18bb7de6777b64d1d5\netty-resolver-dns-classes-macos-4.2.0.RC2.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.netty\netty-resolver-dns\4.2.0.RC2\3a9148ee78391725ed7d98d6693be7ceeca4c7a6\netty-resolver-dns-4.2.0.RC2.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.netty\netty-handler\4.2.0.RC2\a4dee7ccde0a78202d068fa7cf03925990635365\netty-handler-4.2.0.RC2.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.netty\netty-codec-socks\4.2.0.RC2\2603174cc212ae6849cc6fdebf8c0c0c1c57c392\netty-codec-socks-4.2.0.RC2.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.netty\netty-codec-dns\4.2.0.RC2\91aae9176e857eff4f5b40ed0efb2834b65216df\netty-codec-dns-4.2.0.RC2.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.netty\netty-codec\4.2.0.RC2\d951c7890eb2530d20ef1894494cc684d1f2d4ac\netty-codec-4.2.0.RC2.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.netty\netty-codec-compression\4.2.0.RC2\96033f162c085db64366cd962318886d7448e9b8\netty-codec-compression-4.2.0.RC2.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.netty\netty-codec-protobuf\4.2.0.RC2\a14b61e58da08dba1b94f2f255cff95bf0b6b7a1\netty-codec-protobuf-4.2.0.RC2.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.netty\netty-codec-marshalling\4.2.0.RC2\3b244e3689e720dd4da3484ba14c0fc2ea844dcb\netty-codec-marshalling-4.2.0.RC2.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.netty\netty-transport-classes-epoll\4.2.0.RC2\b32a78f977bc25dd9ca0c18216b2ec9011095fae\netty-transport-classes-epoll-4.2.0.RC2.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.netty\netty-transport-native-unix-common\4.2.0.RC2\8d71732cb82f08a427a99a45a2b1dabe9603fc9f\netty-transport-native-unix-common-4.2.0.RC2.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.netty\netty-codec-base\4.2.0.RC2\809bed7200d1be4ea0c2b11feca7c1362ae22ee9\netty-codec-base-4.2.0.RC2.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.netty\netty-transport\4.2.0.RC2\a77422a14694277e8cf392f1903c5cef9f84306b\netty-transport-4.2.0.RC2.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.netty\netty-buffer\4.2.0.RC2\ef6f3359dd97b1b184302c107e061bf5c4fa321f\netty-buffer-4.2.0.RC2.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.netty\netty-codec-haproxy\4.2.0.RC2\962d09b2e7b1c0487d442f1f9df54cf471ec5983\netty-codec-haproxy-4.2.0.RC2.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.netty\netty-codec-memcache\4.2.0.RC2\2cc0dfa4fb4492f1b4018b874f8d0ca2690abf7d\netty-codec-memcache-4.2.0.RC2.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.netty\netty-codec-mqtt\4.2.0.RC2\a11d0fee2162de3e273ceeba90564023406cf0fd\netty-codec-mqtt-4.2.0.RC2.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.netty\netty-codec-redis\4.2.0.RC2\a27a8cc521af54167980712042bbee32f46075f\netty-codec-redis-4.2.0.RC2.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.netty\netty-codec-smtp\4.2.0.RC2\1c1f46e5c7b0bef31c3fffa7705bbd0e10a1bd4a\netty-codec-smtp-4.2.0.RC2.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.netty\netty-codec-stomp\4.2.0.RC2\ea237202bd575bb22954d26a595ee822892cd8b0\netty-codec-stomp-4.2.0.RC2.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.netty\netty-codec-xml\4.2.0.RC2\951688f4f73c6346b49bdff6da2373fc712df8e2\netty-codec-xml-4.2.0.RC2.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\com.google.protobuf.nano\protobuf-javanano\3.0.0-alpha-5\357e60f95cebb87c72151e49ba1f570d899734f8\protobuf-javanano-3.0.0-alpha-5.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\org.jboss.marshalling\jboss-marshalling\1.4.11.Final\3a8468f58c8a9f2934460f2cc1dacc05f5c86afc\jboss-marshalling-1.4.11.Final.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.netty\netty-resolver\4.2.0.RC2\d96cc92ccf8f62b0fbc8aca44266fc8746971f9b\netty-resolver-4.2.0.RC2.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.netty\netty-common\4.2.0.RC2\221ce8781fb1651fb1b741fd644349d4cbbf7f26\netty-common-4.2.0.RC2.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.netty\netty-handler-ssl-ocsp\4.2.0.RC2\fb25b5d883ecfcb4e22f424c8dbcbf8349f96230\netty-handler-ssl-ocsp-4.2.0.RC2.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.netty\netty-transport-rxtx\4.2.0.RC2\ced617eb54f37a082f4be6376e0bcaab70af7e5c\netty-transport-rxtx-4.2.0.RC2.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.netty\netty-transport-sctp\4.2.0.RC2\5e88d73778912d1e9fef506d3002229a632c42ad\netty-transport-sctp-4.2.0.RC2.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.netty\netty-transport-udt\4.2.0.RC2\b2bf98dfb34ac4ed4319479b435ac6a5bbf762fc\netty-transport-udt-4.2.0.RC2.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.netty\netty-pkitesting\4.2.0.RC2\b5ab37fda3740a496c89cb589ad8dbdc445a84d8\netty-pkitesting-4.2.0.RC2.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\org.bouncycastle\bcpkix-jdk18on\1.79\7693cec3b8779b74b35466dcaeeaac7409872954\bcpkix-jdk18on-1.79.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\org.bouncycastle\bcutil-jdk18on\1.79\ecfc5aef97cc7676ea0de5c53c407b9f533f0ad5\bcutil-jdk18on-1.79.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\org.bouncycastle\bcprov-jdk18on\1.79\4d8e2732bcee15f1db93df266c3f5b70ce5cac21\bcprov-jdk18on-1.79.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.netty\netty-transport-classes-kqueue\4.2.0.RC2\dd851c6927e0e33d4c140a421285cbe332e9134f\netty-transport-classes-kqueue-4.2.0.RC2.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.netty\netty-transport-classes-io_uring\4.2.0.RC2\fb9870e95888bfcbe35d1c99f4355f47903abeeb\netty-transport-classes-io_uring-4.2.0.RC2.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.projectreactor.netty\reactor-netty-http\1.2.2\ca43d38c307ba9b0e15695f0e61f519d8fb7a51d\reactor-netty-http-1.2.2.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.projectreactor.netty\reactor-netty-core\1.2.2\56f274c7a4b46f1b9f15aee8a4294d96484f3f7a\reactor-netty-core-1.2.2.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.projectreactor\reactor-core\3.7.2\18e669540bcadf4fae1761779a57a991beb013ec\reactor-core-3.7.2.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\org.reactivestreams\reactive-streams\1.0.4\3864a1320d97d7b045f729a326e1e077661f31b7\reactive-streams-1.0.4.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\com.google.guava\guava\33.2.1-jre\818e780da2c66c63bbb6480fef1f3855eeafa3e4\guava-33.2.1-jre.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\org.jetbrains\intellij-fernflower\1.2.1.16\ccedc390562544d83f3d420038be747afb9d73c0\intellij-fernflower-1.2.1.16.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\net.fabricmc\tiny-mappings-parser\0.3.0+build.17\2f10540a290e382a7cd35c16ec3900046a4e252\tiny-mappings-parser-0.3.0+build.17.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\net.fabricmc\tiny-remapper\0.8.2\2cc6565989469ec38893bfb7802b31c0d0d11ea0\tiny-remapper-0.8.2.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\net.fabricmc\access-widener\2.1.0\f62a27adbfd8ab4d4fa5681793039f2c0b177155\access-widener-2.1.0.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\org.ow2.sat4j\org.ow2.sat4j.pb\2.3.6\b5c6acac9ad833b30c86697577fe191d50c76caa\org.ow2.sat4j.pb-2.3.6.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\org.ow2.sat4j\org.ow2.sat4j.core\2.3.6\e29692f97d9d2ce3cddb3fbcc2e9f5d9be6c3c82\org.ow2.sat4j.core-2.3.6.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\org.jetbrains\annotations\24.0.0\69b8b443c437fdeefa8d20c18d257b94836a92b9\annotations-24.0.0.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\commons-cli\commons-cli\1.5.0\dc98be5d5390230684a092589d70ea76a147925c\commons-cli-1.5.0.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\org.apache.commons\commons-lang3\3.12.0\c6842c86792ff03b9f1d1fe2aab8dc23aa6c6f0e\commons-lang3-3.12.0.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\org.xerial\sqlite-jdbc\3.49.0.0\b759e513adadb7c7e600b709fb7df3ac560276bd\sqlite-jdbc-3.49.0.0.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\net.java.dev.jna\jna\5.14.0\67bf3eaea4f0718cb376a181a629e5f88fa1c9dd\jna-5.14.0.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\org.reflections\reflections\0.10.2\b638d7ca0e0fe0146b60a0e7ba232ad852a73b31\reflections-0.10.2.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\org.burningwave\core\12.64.2\93cceeb5c782560884ad0b4cae459003977667f2\core-12.64.2.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\org.apache.logging.log4j\log4j-plugins\3.0.0-beta2\dc24089857163f36a6f3adb8b9036628def859c4\log4j-plugins-3.0.0-beta2.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.netty\netty-resolver-dns-native-macos\4.2.0.RC2\e367a56031b195a8b2d2273a0df986b7ea560c60\netty-resolver-dns-native-macos-4.2.0.RC2-osx-aarch_64.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.netty\netty-resolver-dns-native-macos\4.2.0.RC2\58c0bf1a113ac8f79d8a8d440a42d6884e4bbacf\netty-resolver-dns-native-macos-4.2.0.RC2-osx-x86_64.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.netty\netty-transport-native-epoll\4.2.0.RC2\d51f71e1bedf82324fcd7257c282fd1e84bdacad\netty-transport-native-epoll-4.2.0.RC2-linux-aarch_64.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.netty\netty-transport-native-epoll\4.2.0.RC2\52dd97e844504da4ef233a8466b99ccce2911f71\netty-transport-native-epoll-4.2.0.RC2-linux-riscv64.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.netty\netty-transport-native-epoll\4.2.0.RC2\c6c5f167fce2b6eaa511c413d9acbf7327759293\netty-transport-native-epoll-4.2.0.RC2-linux-x86_64.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.netty\netty-transport-native-io_uring\4.2.0.RC2\134c261c2685fc9dfb6e677a01b10e6bcc3c490\netty-transport-native-io_uring-4.2.0.RC2-linux-aarch_64.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.netty\netty-transport-native-io_uring\4.2.0.RC2\f677d7254ceac4e175a9faa64d8f7fbbe7633f62\netty-transport-native-io_uring-4.2.0.RC2-linux-riscv64.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.netty\netty-transport-native-io_uring\4.2.0.RC2\e1475bbf93f26e23bc9cab76731f2f36da8bc14f\netty-transport-native-io_uring-4.2.0.RC2-linux-x86_64.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.netty\netty-transport-native-kqueue\4.2.0.RC2\9877ae37426d951796c650b087f3c0ce181d072c\netty-transport-native-kqueue-4.2.0.RC2-osx-aarch_64.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.netty\netty-transport-native-kqueue\4.2.0.RC2\77622c5a9e3fec24badb0982ac09d904ef0051\netty-transport-native-kqueue-4.2.0.RC2-osx-x86_64.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\com.google.protobuf\protobuf-java\3.21.9\ed1240d9231044ce6ccf1978512f6e44416bb7e7\protobuf-java-3.21.9.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.netty.incubator\netty-incubator-codec-native-quic\0.0.70.Final\59497ce17b7183c11b6d40735257c3c70e1a7050\netty-incubator-codec-native-quic-0.0.70.Final-linux-aarch_64.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.netty.incubator\netty-incubator-codec-native-quic\0.0.70.Final\71ecd9c94501240220742ff65ef8baaebcfc938d\netty-incubator-codec-native-quic-0.0.70.Final-linux-x86_64.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.netty.incubator\netty-incubator-codec-native-quic\0.0.70.Final\743fce9c3e12a8b4ce29c02f24a365e4e6b221c9\netty-incubator-codec-native-quic-0.0.70.Final-osx-aarch_64.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.netty.incubator\netty-incubator-codec-native-quic\0.0.70.Final\5a102fbb02df83f353e1331a394856af00cefbb4\netty-incubator-codec-native-quic-0.0.70.Final-osx-x86_64.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.netty.incubator\netty-incubator-codec-native-quic\0.0.70.Final\6cc16a38a58406b69498359761826d0141fcbc67\netty-incubator-codec-native-quic-0.0.70.Final-windows-x86_64.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.netty.incubator\netty-incubator-codec-classes-quic\0.0.70.Final\1eb02a7175175e80c5562741f6db66a6bc150dd2\netty-incubator-codec-classes-quic-0.0.70.Final.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.projectreactor.netty.incubator\reactor-netty-incubator-quic\0.2.2\a6ce4d83af3a6525ef760d904c44e765218fe19b\reactor-netty-incubator-quic-0.2.2.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\com.google.guava\failureaccess\1.0.2\c4a06a64e650562f30b7bf9aaec1bfed43aca12b\failureaccess-1.0.2.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\com.google.guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\b421526c5f297295adef1c886e5246c39d4ac629\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\com.google.code.findbugs\jsr305\3.0.2\25ea2e8b0c338a877313bd4672d3fe056ea78f0d\jsr305-3.0.2.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\org.checkerframework\checker-qual\3.42.0\638ec33f363a94d41a4f03c3e7d3dcfba64e402d\checker-qual-3.42.0.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\com.google.errorprone\error_prone_annotations\2.26.1\c1fde57694bdc14e8618899aaa6e857d9465d7de\error_prone_annotations-2.26.1.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\com.mysql\mysql-connector-j\8.0.33\9e64d997873abc4318620264703d3fdb6b02dd5a\mysql-connector-j-8.0.33.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\org.javassist\javassist\3.28.0-GA\9a958811a88381bb159cc2f5ed79c34a45c4af7a\javassist-3.28.0-GA.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\org.burningwave\jvm-driver\8.15.0\25726c48ca638be8483ae5152be0ab6fc668760e\jvm-driver-8.15.0.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\.gradle\caches\modules-2\files-2.1\io.github.toolfactory\jvm-driver\9.6.0\2b1b7fc19853817e6ff1e266555a4d0267d3300e\jvm-driver-9.6.0.jar to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding D:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2024.2.0.2\lib\idea_rt.jar to classpath.
+[01:10:09] [INFO] [FabricLoader/GameProvider]: Unlocking app!
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding D:\proj\hanana_app\build\libs\hanana_app-1.0-SNAPSHOT-all.jar to classpath.
+[01:10:09] [INFO] [FabricLoader/GameProvider]: Unlocking legacy mods!
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding H:\proj\hanana_glgw\run\mods\app_webui-1.0.3.jar to classpath.
+[01:10:09] [INFO] [FabricLoader/GameProvider]: Unlocking extra mods!
+[01:10:09] [DEBUG] [FabricLoader/Knot]: Adding ..\build\classes\java\main to classpath.
+[01:10:09] [DEBUG] [FabricLoader/Entrypoint]: No subscribers for entrypoint 'preLaunch'
+[01:10:09] [DEBUG] [FabricLoader/Mixin]: Preparing mixins for MixinEnvironment[DEFAULT]
+[01:10:09] [DEBUG] [FabricLoader/Mixin]: Selecting config mixinextras.init.mixins.json
+[01:10:09] [DEBUG] [FabricLoader/MixinExtras|Service]: com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.4) is taking over from null
+[01:10:09] [DEBUG] [FabricLoader/Mixin]: Registering new injector for @Inject with org.spongepowered.asm.mixin.injection.struct.CallbackInjectionInfo
+[01:10:09] [DEBUG] [FabricLoader/Mixin]: Registering new injector for @ModifyArg with org.spongepowered.asm.mixin.injection.struct.ModifyArgInjectionInfo
+[01:10:09] [DEBUG] [FabricLoader/Mixin]: Registering new injector for @ModifyArgs with org.spongepowered.asm.mixin.injection.struct.ModifyArgsInjectionInfo
+[01:10:09] [DEBUG] [FabricLoader/Mixin]: Registering new injector for @Redirect with org.spongepowered.asm.mixin.injection.struct.RedirectInjectionInfo
+[01:10:09] [DEBUG] [FabricLoader/Mixin]: Registering new injector for @ModifyVariable with org.spongepowered.asm.mixin.injection.struct.ModifyVariableInjectionInfo
+[01:10:09] [DEBUG] [FabricLoader/Mixin]: Registering new injector for @ModifyConstant with org.spongepowered.asm.mixin.injection.struct.ModifyConstantInjectionInfo
+[01:10:09] [DEBUG] [FabricLoader/Mixin]: Selecting config webui.mixins.json
+[01:10:09] [DEBUG] [FabricLoader/Mixin]: Preparing mixinextras.init.mixins.json (0)
+[01:10:09] [DEBUG] [FabricLoader/Mixin]: Preparing webui.mixins.json (1)
+[01:10:09] [DEBUG] [FabricLoader/Mixin]: Prepared 1 mixins in 0.323 sec (323.0ms avg) (0ms load, 0ms transform, 0ms plugin)
+[01:10:09] [INFO] [FabricLoader/GameProvider]: Patched!
+[01:10:09] [INFO] [FabricLoader/MixinExtras|Service]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.4).
+[01:10:09] [DEBUG] [FabricLoader/Mixin]: Registering new injector for @SugarWrapper with com.llamalad7.mixinextras.sugar.impl.SugarWrapperInjectionInfo
+[01:10:09] [DEBUG] [FabricLoader/Mixin]: Registering new injector for @FactoryRedirectWrapper with com.llamalad7.mixinextras.wrapper.factory.FactoryRedirectWrapperInjectionInfo
+[01:10:09] [DEBUG] [FabricLoader/Mixin]: Registering new injector for @ExpressionInjectorWrapper with com.llamalad7.mixinextras.expression.impl.wrapper.ExpressionInjectorWrapperInjectionInfo
+[01:10:10] [DEBUG] [FabricLoader/Mixin]: Mixing MixinModLoader from webui.mixins.json into org.eu.hanana.reimu.hnnapp.ModLoader
+[01:10:10] [DEBUG] [FabricLoader/Mixin]: webui.mixins.json:MixinModLoader from mod webui: Class version 65 required is higher than the class version supported by the current version of Mixin (JAVA_16 supports class version 60)
+[01:10:17] [DEBUG] [FabricLoader/Entrypoint]: Iterating over entrypoint 'main'
+[01:10:17] [INFO] [webui/]: webui is loaded!
+[01:10:17] [DEBUG] [FabricLoader/Entrypoint]: No subscribers for entrypoint 'client'
