@@ -29,5 +29,6 @@ public class Main {
         wui.handlers.add(new ItemSubmitHandler());
         wui.handlers.add(new ItemSavedHandler());
         wui.handlers.add(new ItemTotalHandler());
+        wui.handlers.add(new GlgwProfileHandler());
     }
 }
