@@ -21,10 +21,8 @@ import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
 import java.util.ArrayList;
 import java.util.HashMap;
-import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Map;
-import java.util.Set;
 
 /**
  * 创建易支付订单。金额/商品合法性全部由服务端根据数据库重新计算，
@@ -199,7 +197,8 @@ public class PayCreateHandler extends PaymentHandlerSupport {
         if (array.size() > 200) {
             throw new IllegalArgumentException("商品数量过多");
         }
-        Set<Integer> ids = new LinkedHashSet<>();
+        // 同一商品可以重复出现，每个元素都算一件；按前端提交顺序保留。
+        List<Integer> ids = new ArrayList<>();
         for (JsonElement element : array) {
             if (element == null || !element.isJsonPrimitive()) {
                 throw new IllegalArgumentException("商品列表格式错误");
@@ -218,7 +217,7 @@ public class PayCreateHandler extends PaymentHandlerSupport {
         if (ids.isEmpty()) {
             throw new IllegalArgumentException("请先选择商品");
         }
-        return new ArrayList<>(ids);
+        return ids;
     }
 
     private long priceToCents(JsonElement priceElement) {
