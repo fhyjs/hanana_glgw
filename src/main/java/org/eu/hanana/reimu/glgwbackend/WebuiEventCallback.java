@@ -43,6 +43,21 @@ public class WebuiEventCallback extends EventCallback {
                     (new ColumnData("terminal_account", "VARCHAR(255)")).setNotNull(true).setUnique(true),
                     (new ColumnData("glgw_username", "VARCHAR(500)")).setNotNull(true)}));
 
+            // 易支付订单。金额以“分”为单位，out_trade_no 唯一，绑定下单时的终端账户。
+            db.createTableFromJson((new TableData("glgw_pay_order")).addColumns(new ColumnData[]{
+                    (new ColumnData("id", "int")).setAutoIncrement(true).setNotNull(true).setPrimaryKey(true).setUnique(true),
+                    (new ColumnData("out_trade_no", "VARCHAR(64)")).setNotNull(true).setUnique(true),
+                    (new ColumnData("terminal_account", "VARCHAR(255)")).setNotNull(true),
+                    (new ColumnData("shop_entry", "VARCHAR(255)")).setNotNull(true),
+                    (new ColumnData("item_list", "TEXT")).setNotNull(true),
+                    (new ColumnData("amount_cents", "BIGINT")).setNotNull(true),
+                    (new ColumnData("status", "INT")).setNotNull(true),
+                    (new ColumnData("trade_no", "VARCHAR(64)")),
+                    (new ColumnData("pay_type", "VARCHAR(32)")),
+                    (new ColumnData("created_at", "BIGINT")).setNotNull(true),
+                    (new ColumnData("paid_at", "BIGINT")),
+                    (new ColumnData("last_error", "VARCHAR(500)"))}));
+
         } catch (Throwable $ex) {
             throw $ex;
         }

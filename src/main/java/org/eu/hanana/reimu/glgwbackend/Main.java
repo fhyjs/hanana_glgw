@@ -32,5 +32,9 @@ public class Main {
         wui.handlers.add(new GlgwProfileHandler());
         wui.handlers.add(new CaptchaHandler());
         wui.handlers.add(new RegisterHandler());
+        wui.handlers.add(new PayCreateHandler());
+        wui.handlers.add(new PayStatusHandler());
+        wui.handlers.add(new PayNotifyHandler());
+        wui.handlers.add(new PayReturnHandler());
     }
 }
