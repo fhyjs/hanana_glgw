@@ -9,6 +9,7 @@ import org.junit.jupiter.api.Test;
 
 import java.io.OutputStream;
 import java.net.InetSocketAddress;
+import java.net.URI;
 import java.nio.charset.StandardCharsets;
 import java.security.KeyPair;
 import java.security.KeyPairGenerator;
@@ -114,10 +115,50 @@ class EzfpClientTest {
             assertEquals("https://notify.test/notify", request.get("notify_url"));
             assertEquals("https://return.test/return", request.get("return_url"));
             assertEquals("RSA", request.get("sign_type"));
+            assertEquals("alipay", request.get("type"));
             assertNotNull(request.get("sign"));
         } finally {
             server.stop(0);
         }
+    }
+
+    @Test
+    void createPaymentWithEmptyTypeReturnsSignedCashierUrl() throws Exception {
+        KeyPair merchant = newKeyPair();
+        KeyPair platform = newKeyPair();
+        ConfigCore.Config.pay_gateway = "https://pay.example";
+        ConfigCore.Config.pay_pid = "1001";
+        ConfigCore.Config.pay_private_key = pem("PRIVATE KEY", merchant.getPrivate().getEncoded());
+        ConfigCore.Config.pay_public_key = pem("PUBLIC KEY", platform.getPublic().getEncoded());
+        ConfigCore.Config.pay_type = "";
+        ConfigCore.Config.pay_notify_url = "https://notify.test/notify";
+        ConfigCore.Config.pay_return_url = "https://return.test/return";
+
+        EzfpClient.CreateResult result =
+                EzfpClient.createPayment("ORDER_CASHIER", 1234, "测试商品", "127.0.0.1");
+        URI uri = URI.create(result.payUrl);
+        assertEquals("https", uri.getScheme());
+        assertEquals("pay.example", uri.getHost());
+        assertEquals("/api/pay/submit", uri.getPath());
+        assertEquals("", result.payType);
+        assertEquals("", result.tradeNo);
+
+        Map<String, String> request = PaymentSupport.parseQuery(uri.getRawQuery());
+        assertNotNull(request);
+        assertEquals("1001", request.get("pid"));
+        assertEquals("ORDER_CASHIER", request.get("out_trade_no"));
+        assertEquals("https://notify.test/notify", request.get("notify_url"));
+        assertEquals("https://return.test/return", request.get("return_url"));
+        assertEquals("测试商品", request.get("name"));
+        assertEquals("12.34", request.get("money"));
+        assertEquals("RSA", request.get("sign_type"));
+        assertNotNull(request.get("timestamp"));
+        assertTrue(request.get("timestamp").matches("\\d{10}"));
+        assertNotNull(request.get("sign"));
+        assertTrue(PaymentSupport.verifyParams(request, merchant.getPublic()));
+        assertTrue(!request.containsKey("type"));
+        assertTrue(!request.containsKey("method"));
+        assertTrue(!request.containsKey("clientip"));
     }
 
     @Test
@@ -141,7 +182,7 @@ class EzfpClientTest {
         ConfigCore.Config.pay_pid = "1001";
         ConfigCore.Config.pay_private_key = pem("PRIVATE KEY", merchant.getPrivate().getEncoded());
         ConfigCore.Config.pay_public_key = pem("PUBLIC KEY", platform.getPublic().getEncoded());
-        ConfigCore.Config.pay_type = "";
+        ConfigCore.Config.pay_type = "alipay";
         ConfigCore.Config.pay_notify_url = "https://notify.test/notify";
         ConfigCore.Config.pay_return_url = "https://return.test/return";
     }

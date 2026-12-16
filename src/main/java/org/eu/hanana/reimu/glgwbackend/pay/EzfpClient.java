@@ -118,6 +118,9 @@ public final class EzfpClient {
         String notifyUrl = PaymentSupport.trim(ConfigCore.Config.pay_notify_url);
         String returnUrl = PaymentSupport.trim(ConfigCore.Config.pay_return_url);
         String type = PaymentSupport.trim(ConfigCore.Config.pay_type);
+        if (type.isEmpty()) {
+            return createCashierPayment(gateway, pid, notifyUrl, returnUrl, outTradeNo, cents, name);
+        }
 
         PrivateKey privateKey = merchantPrivateKey();
         PublicKey publicKey = platformPublicKey();
@@ -179,6 +182,39 @@ public final class EzfpClient {
             throw new PaymentException("支付平台返回的支付地址格式不正确");
         }
         return new CreateResult(outTradeNo, payUrl, PaymentSupport.trim(data.get("trade_no")), payType);
+    }
+
+    /**
+     * 商户未指定支付方式时，返回平台收银台的跳转地址。
+     *
+     * <p>/api/pay/submit 的 type 可留空，平台会展示当前商户可用的支付方式；
+     * 这里只生成带签名的地址，不预先向平台下单，订单在用户打开收银台时才创建。</p>
+     */
+    private static CreateResult createCashierPayment(String gateway, String pid, String notifyUrl,
+            String returnUrl, String outTradeNo, long cents, String name) throws PaymentException {
+        Map<String, String> params = new LinkedHashMap<>();
+        params.put("pid", pid);
+        params.put("out_trade_no", outTradeNo);
+        params.put("notify_url", notifyUrl);
+        params.put("return_url", returnUrl);
+        params.put("name", PaymentSupport.truncateUtf8(
+                PaymentSupport.isBlank(name) ? "商品预定" : name.trim(), 127));
+        params.put("money", PaymentSupport.moneyString(cents));
+        params.put("timestamp", String.valueOf(Instant.now().getEpochSecond()));
+
+        PrivateKey privateKey = merchantPrivateKey();
+        try {
+            params.put("sign", PaymentSupport.signParams(params, privateKey));
+        } catch (GeneralSecurityException e) {
+            throw new PaymentException("商户私钥签名失败，请检查后台配置", e);
+        }
+        params.put("sign_type", "RSA");
+
+        String payUrl = gateway + "/api/pay/submit?" + PaymentSupport.formEncode(params);
+        if (!PaymentSupport.isSafePayUrl(payUrl)) {
+            throw new PaymentException("支付平台收银台地址格式不正确");
+        }
+        return new CreateResult(outTradeNo, payUrl, "", "");
     }
 
     public static QueryResult queryPayment(String outTradeNo, String tradeNo) throws PaymentException {
