@@ -8,6 +8,7 @@ import org.apache.logging.log4j.Logger;
 import org.eu.hanana.reimu.app.mod.webui.Util;
 import org.eu.hanana.reimu.webui.core.database.IDatabase;
 import org.eu.hanana.reimu.webui.handler.AbstractEasyPathHandler;
+import org.eu.hanana.reimu.webui.session.User;
 import org.reactivestreams.Publisher;
 import reactor.core.publisher.Mono;
 import reactor.core.scheduler.Schedulers;
@@ -42,12 +43,12 @@ public class RegisterHandler extends AbstractEasyPathHandler {
                 .aggregate()
                 .asString(StandardCharsets.UTF_8)
                 .defaultIfEmpty("")
-                .flatMap(body -> Mono.fromCallable(() -> register(body))
+                .flatMap(body -> Mono.fromCallable(() -> register(body, request))
                         .subscribeOn(Schedulers.boundedElastic()))
                 .flatMap(json -> sendJson(response, json));
     }
 
-    private String register(String body) {
+    private String register(String body, HttpServerRequest request) {
         if (body == null || body.trim().isEmpty()) return error("请求内容为空");
 
         JsonObject json;
@@ -68,6 +69,14 @@ public class RegisterHandler extends AbstractEasyPathHandler {
         if (password == null) return error("密码格式错误");
         if (password.isEmpty()) return error("请输入密码");
         if (password.length() > MAX_PASSWORD_LENGTH) return error("密码过长");
+
+        String captcha = stringField(json, "captcha");
+        if (captcha == null) return error("请输入验证码");
+        captcha = captcha.trim();
+        if (!captcha.matches("\\d{" + CaptchaSupport.CODE_LENGTH + "}")) return error("请输入 4 位数字验证码");
+        User user = webUi.getSessionManage().getUser(request);
+        String captchaError = CaptchaSupport.verifyAndConsume(user, captcha);
+        if (captchaError != null) return error(captchaError);
 
         try {
             if (webUi.getDatabaseConfig() == null) return error("数据库未配置");
